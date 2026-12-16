@@ -121,7 +121,7 @@ export function ProjectCard({ project, language, onClick, index }: ProjectCardPr
         </p>
 
         <p
-          className="text-white/60 tracking-tight mt-3"
+          className="hidden md:block text-white/60 tracking-tight mt-3"
           style={{
             fontSize: '15px',
             fontWeight: 300,

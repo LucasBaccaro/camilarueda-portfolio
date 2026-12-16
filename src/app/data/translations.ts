@@ -35,7 +35,7 @@ export const translations = {
           company: 'Luca Studio',
           period: '2024 – Actualidad',
           description:
-            'Diseño y desarrollo de productos digitales web para distintos clientes. Trabajo end-to-end: research, arquitectura de información, wireframes, diseño responsive en Figma, desarrollo frontend y sistemas de diseño.',
+            'Diseño y desarrollo de productos digitales web para distintos clientes. Trabajo end-to-end: research, arquitectura de información, wireframes, diseño en alta fidelidad en Figma, desarrollo frontend y sistemas de diseño.',
         },
       ],
       education: [
@@ -92,7 +92,7 @@ export const translations = {
           company: 'Luca Studio',
           period: '2024 – Present',
           description:
-            'Design and development of web digital products for different clients. End-to-end work: research, information architecture, wireframes, responsive design in Figma, frontend development and design systems.',
+            'Design and development of web digital products for different clients. End-to-end work: research, information architecture, wireframes, high-fidelity design in Figma, frontend development and design systems.',
         },
       ],
       education: [
