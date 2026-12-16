@@ -5,6 +5,7 @@ import { SelectedWork } from '@/app/components/SelectedWork';
 import { ProjectDetail } from '@/app/components/ProjectDetail';
 import { CASE_STUDIES } from '@/app/components/caseStudies';
 import { About } from '@/app/components/About';
+import { Experience } from '@/app/components/Experience';
 import { Contact } from '@/app/components/Contact';
 import { projects } from '@/app/data/projects';
 import type { Language } from '@/app/data/translations';
@@ -114,6 +115,7 @@ export default function App() {
         <Hero language={language} />
         <SelectedWork language={language} onProjectClick={handleProjectClick} />
         <About language={language} />
+        <Experience language={language} />
         <Contact language={language} />
       </>
     );
