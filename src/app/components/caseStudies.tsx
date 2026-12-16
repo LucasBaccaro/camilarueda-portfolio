@@ -7,6 +7,7 @@ import { FernandoRuedaCase } from '@/app/components/fernando/FernandoRuedaCase';
 import { FernandoRuedaCover } from '@/app/components/fernando/FernandoRuedaCover';
 import { LucaStudioCase } from '@/app/components/luca/LucaStudioCase';
 import { PausaActivaCase } from '@/app/components/pausa/PausaActivaCase';
+import { PinarRosaCase } from '@/app/components/pinar/PinarRosaCase';
 import { PausaActivaCover } from '@/app/components/pausa/PausaActivaCover';
 
 interface CaseStudy {
@@ -21,5 +22,6 @@ export const CASE_STUDIES: Record<string, CaseStudy> = {
   'airbnb-clon': { Page: AirbnbCase },
   'fernando-rueda': { Page: FernandoRuedaCase, Cover: FernandoRuedaCover },
   'luca-studio': { Page: LucaStudioCase },
+  'pinar-rosa': { Page: PinarRosaCase },
   'pausa-activa': { Page: PausaActivaCase, Cover: PausaActivaCover },
 };

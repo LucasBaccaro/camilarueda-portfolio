@@ -38,6 +38,41 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: 'pinar-rosa',
+    title: {
+      es: 'Pinar Rosa',
+      en: 'Pinar Rosa',
+    },
+    category: {
+      es: 'UX/UI · Desarrollo web · Inmobiliario',
+      en: 'UX/UI · Web development · Real estate',
+    },
+    year: '2026',
+    imageUrl: '/pinar-rosa/portada.png',
+    description: {
+      es: 'Sitio web de un estudio de arquitectura y desarrolladora para mostrar sus tres casas en venta y recibir consultas.',
+      en: 'Website for an architecture studio and developer to showcase its three houses for sale and receive inquiries.',
+    },
+    context: {
+      es: 'Pinar Rosa lanzaba tres casas en Pinamar Norte y necesitaba un sitio para mostrarlas y recibir consultas.',
+      en: 'Pinar Rosa was launching three houses in Pinamar Norte and needed a site to present them and receive inquiries.',
+    },
+    role: {
+      es: 'Diseño UX/UI y desarrollo web',
+      en: 'UX/UI design and web development',
+    },
+    responsibilities: {
+      es: ['Arquitectura de contenido', 'Diseño de interfaz', 'Desarrollo web', 'Contenido para Instagram'],
+      en: ['Content architecture', 'Interface design', 'Web development', 'Instagram content'],
+    },
+    outcome: {
+      es: 'Un sitio en español que presenta los tres desarrollos y deja el contacto a un clic.',
+      en: 'A Spanish-language site that presents the three developments and keeps contact one click away.',
+    },
+    heroImageUrl: '/pinar-rosa/home.png',
+    liveUrl: 'https://pinarrosagroup.com.ar/',
+  },
+  {
     id: 'aura-weather',
     title: {
       es: 'Aura Weather',
